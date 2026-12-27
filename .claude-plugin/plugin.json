@@ -1,0 +1,25 @@
+{
+  "name": "donebun",
+  "displayName": "Donebun",
+  "version": "1.1.0",
+  "description": "Connects Claude Code to Donebun, a free desktop pet for Windows. The pet cheers when Claude finishes and waves when Claude needs your answer.",
+  "author": {
+    "name": "HoaKit",
+    "url": "https://hoakit.dev"
+  },
+  "homepage": "https://hoakit.dev/donebun/",
+  "repository": "https://github.com/hoa-git/donebun",
+  "license": "MIT",
+  "keywords": [
+    "desktop-pet",
+    "notifications",
+    "windows",
+    "hooks",
+    "pixel-art"
+  ],
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  }
+}

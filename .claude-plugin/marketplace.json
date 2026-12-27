@@ -1,0 +1,12 @@
+{
+  "name": "hoakit",
+  "owner": { "name": "HoaKit" },
+  "metadata": { "description": "Claude Code plugins by HoaKit" },
+  "plugins": [
+    {
+      "name": "donebun",
+      "source": "./",
+      "description": "A free desktop pet for Windows that cheers when Claude Code finishes and waves when it needs your answer."
+    }
+  ]
+}
