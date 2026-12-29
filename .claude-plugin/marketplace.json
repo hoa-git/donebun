@@ -7,6 +7,11 @@
       "name": "donebun",
       "source": "./",
       "description": "A free desktop pet for Windows that cheers when Claude Code finishes and waves when it needs your answer."
+    },
+    {
+      "name": "donebun-mac",
+      "source": "./mac",
+      "description": "The same pet on a Mac with Apple Silicon: cheers when Claude Code finishes and waves when it needs your answer."
     }
   ]
 }
